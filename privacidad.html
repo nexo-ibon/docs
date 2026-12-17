@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nexo · Política de privacidad</title>
+<style>
+  body { font: 17px/1.6 system-ui, sans-serif; max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; color: #1d2421; background: #fbfcfb; }
+  h1 { font-size: 1.9rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  a { color: #1d7a5a; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: left; padding: .4rem .5rem; border-bottom: 1px solid #dfe5e2; vertical-align: top; }
+  footer { margin-top: 3rem; font-size: .9rem; color: #6a756f; }
+</style>
+</head>
+<body>
+<h1>Política de privacidad de Nexo</h1>
+<p>Última actualización: 17 de diciembre de 2026.</p>
+
+<p>Nexo es un programa personal con un único usuario, que es también quien lo instala y lo gestiona. No es un servicio público: nadie más puede registrarse ni usarlo. Esta política explica qué hace Nexo con los datos de las cuentas de Google que su usuario decide conectar.</p>
+
+<h2>Datos a los que accede</h2>
+<table>
+  <tr><th>Permiso de Google</th><th>Para qué</th></tr>
+  <tr><td>Leer Gmail (<code>gmail.readonly</code>)</td><td>Buscar y leer correos cuando el usuario se lo pide al asistente, o para su resumen de la mañana</td></tr>
+  <tr><td>Borradores (<code>gmail.compose</code>)</td><td>Guardar borradores. Nexo nunca envía correos</td></tr>
+  <tr><td>Ver Calendar (<code>calendar.readonly</code>)</td><td>Ver la agenda del usuario</td></tr>
+  <tr><td>Eventos (<code>calendar.events</code>)</td><td>Crear o cambiar eventos que el usuario pide</td></tr>
+</table>
+
+<h2>Cómo se usan</h2>
+<ul>
+  <li>Solo para dar al usuario las funciones del asistente que él mismo usa: buscar, leer, resumir, preparar borradores y organizar su agenda.</li>
+  <li>Para responder, el asistente envía el texto necesario al modelo de inteligencia artificial que el usuario ha elegido (Anthropic Claude u OpenAI Codex), con la cuenta y la suscripción del propio usuario.</li>
+  <li>No se venden ni se ceden datos a nadie. No se usan para publicidad ni para entrenar modelos de inteligencia artificial generales. Ninguna persona, aparte del usuario, los lee.</li>
+</ul>
+
+<h2>Dónde se guardan</h2>
+<ul>
+  <li>Las claves de acceso de Google se guardan en un archivo privado del servidor del usuario. Nunca se muestran ni se envían al modelo de inteligencia artificial.</li>
+  <li>Nexo no sincroniza ni copia el correo ni el calendario. Lo que el asistente lee para responder queda en el historial de sus conversaciones, en el servidor privado del usuario, y en el del proveedor de inteligencia artificial según las condiciones de la cuenta del usuario. Además conserva lo que el usuario o su asistente deciden apuntar, como un recordatorio o un resumen, en la memoria privada del asistente.</li>
+  <li>Todas las conexiones con Google van cifradas (HTTPS).</li>
+</ul>
+
+<h2>Cómo retirar el acceso</h2>
+<p>El usuario puede desconectar cada cuenta desde los ajustes del asistente en Nexo, lo que retira el acceso en Google y borra las claves. También puede retirarlo en <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+<h2>Uso limitado</h2>
+<p>El uso y la transferencia a cualquier otra aplicación de la información recibida de las API de Google se ajustarán a la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los servicios de API de Google</a>, incluidos los requisitos de uso limitado.</p>
+<p lang="en"><em>Nexo's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</em></p>
+
+<h2>Contacto</h2>
+<p>Para cualquier pregunta sobre esta política, abre una incidencia en <a href="https://github.com/nexo-ibon/docs/issues">github.com/nexo-ibon/docs/issues</a>.</p>
+
+<footer><a href="index.html">Nexo</a> · uso personal</footer>
+</body>
+</html>
